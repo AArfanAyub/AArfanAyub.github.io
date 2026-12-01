@@ -1230,7 +1230,7 @@ img { max-width: 100%; height: auto; }
   <div class="section-header">
     <span class="section-tag">Projects</span>
     <h2 class="section-title">Things I've Built</h2>
-    <p class="section-sub">Real projects, real code, real users — Shipped and open source.</p>
+    <p class="section-sub">Real projects, real code, real users — shipped and running in production.</p>
   </div>
   <div class="project-card">
     <div class="project-header">
@@ -1349,6 +1349,30 @@ img { max-width: 100%; height: auto; }
       <a href="https://aarfanayub.github.io/serumpun/" target="_blank" rel="noopener noreferrer" class="link-primary">Open the App →</a>
       <a href="https://github.com/AArfanAyub/serumpun" target="_blank" rel="noopener noreferrer" class="link-secondary">View on GitHub ↗</a>
       <a href="https://github.com/AArfanAyub/serumpun/releases/latest" target="_blank" rel="noopener noreferrer" class="link-secondary">Download for Windows ↗</a>
+    </div>
+  </div>
+  <div class="project-card">
+    <div class="project-header">
+      <div class="project-icon" aria-hidden="true"><svg viewBox="0 0 64 64" width="34" height="34" fill="none"><circle cx="32" cy="27" r="15" stroke="#FAF8F4" stroke-width="3"/><path d="M12 44h40" stroke="#FAF8F4" stroke-width="3" stroke-linecap="round"/></svg></div>
+      <div class="project-info">
+        <h3>SURYA</h3>
+        <p class="project-tagline">Fragrance Storefront That Writes Orders Straight to a Spreadsheet</p>
+      </div>
+    </div>
+    <div class="project-tags">
+      <span class="project-tag">TypeScript</span>
+      <span class="project-tag">React</span>
+      <span class="project-tag">Vite</span>
+      <span class="project-tag">Tailwind CSS</span>
+      <span class="project-tag">Cloudflare Pages</span>
+      <span class="project-tag">Google Apps Script</span>
+      <span class="project-tag">No Backend</span>
+      <span class="project-tag">Offline Queue</span>
+    </div>
+    <p class="project-desc">A storefront for seven Malaysian heritage fragrance oils, built to run for free with no server at all. The catalogue, cart and checkout are a static Vite + React bundle; submitting an order posts JSON to a Google Apps Script web app, which appends one row to a thirteen-column sheet — timestamp, reference, customer details, shipping region and cost, items, total, payment method, status. The request uses <code>text/plain</code> so there is no CORS preflight, retries twice, and if every attempt fails the order is queued in <code>localStorage</code> and re-sent on the next page load, so a flaky connection never loses a sale. Payment verification stays manual for the seller, and no Google credentials exist anywhere in the frontend. Deploys to Cloudflare Pages, with a GitHub Pages workflow as the fallback.</p>
+    <div class="project-links">
+      <a href="https://aarfanayub.github.io/surya/" target="_blank" rel="noopener noreferrer" class="link-primary">Open the Store →</a>
+      <a href="https://github.com/AArfanAyub/surya" target="_blank" rel="noopener noreferrer" class="link-secondary">View on GitHub ↗</a>
     </div>
   </div>
 </section>
