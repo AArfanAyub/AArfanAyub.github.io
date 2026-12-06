@@ -1355,8 +1355,8 @@ img { max-width: 100%; height: auto; }
     <div class="project-header">
       <div class="project-icon" aria-hidden="true"><svg viewBox="0 0 64 64" width="34" height="34" fill="none"><circle cx="32" cy="27" r="15" stroke="#FAF8F4" stroke-width="3"/><path d="M12 44h40" stroke="#FAF8F4" stroke-width="3" stroke-linecap="round"/></svg></div>
       <div class="project-info">
-        <h3>SURYA</h3>
-        <p class="project-tagline">Fragrance Storefront That Writes Orders Straight to a Spreadsheet</p>
+        <h3>AWARIF</h3>
+        <p class="project-tagline">Zero-Cost E-Commerce Storefront With a Built-In ERP</p>
       </div>
     </div>
     <div class="project-tags">
@@ -1368,11 +1368,12 @@ img { max-width: 100%; height: auto; }
       <span class="project-tag">Google Apps Script</span>
       <span class="project-tag">No Backend</span>
       <span class="project-tag">Offline Queue</span>
+      <span class="project-tag">ERP</span>
     </div>
-    <p class="project-desc">A storefront for seven Malaysian heritage fragrance oils, built to run for free with no server at all. The catalogue, cart and checkout are a static Vite + React bundle; submitting an order posts JSON to a Google Apps Script web app, which appends one row to a thirteen-column sheet — timestamp, reference, customer details, shipping region and cost, items, total, payment method, status. The request uses <code>text/plain</code> so there is no CORS preflight, retries twice, and if every attempt fails the order is queued in <code>localStorage</code> and re-sent on the next page load, so a flaky connection never loses a sale. Payment verification stays manual for the seller, and no Google credentials exist anywhere in the frontend. Deploys to Cloudflare Pages, with a GitHub Pages workflow as the fallback.</p>
+    <p class="project-desc">A complete e-commerce storefront for seven Malaysian heritage fragrance oils, running entirely on free infrastructure — no backend server, no database, RM0/month. The catalogue, cart and checkout are a static Vite + React bundle; submitting an order posts JSON to a Google Apps Script web app that validates server-side and appends to a thirteen-column orders ledger plus a hidden dedup audit tab. Customers download a PNG receipt; failed submissions queue in <code>localStorage</code> and auto-retry, so a flaky connection never loses a sale. The same Google Sheet is also a full ERP — dashboard KPIs, order pipeline, inventory, customers, expenses and monthly profit reports — installable in two pastes. No Google credentials exist anywhere in the frontend. Deploys to Cloudflare Pages, with a GitHub Pages workflow as the fallback.</p>
     <div class="project-links">
-      <a href="https://aarfanayub.github.io/surya/" target="_blank" rel="noopener noreferrer" class="link-primary">Open the Store →</a>
-      <a href="https://github.com/AArfanAyub/surya" target="_blank" rel="noopener noreferrer" class="link-secondary">View on GitHub ↗</a>
+      <a href="https://awarif.pages.dev" target="_blank" rel="noopener noreferrer" class="link-primary">Open the Store →</a>
+      <a href="https://github.com/AArfanAyub/awarif" target="_blank" rel="noopener noreferrer" class="link-secondary">View on GitHub ↗</a>
     </div>
   </div>
 </section>
